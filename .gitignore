@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Testing
+.pytest_cache/
+.tox/
+.coverage
+.cache
+
+# Streamlit
+.streamlit/cache/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+!Dashboard/database/medicines.db
+
+# Confidential hospital datasets
+Data/raw/*
+!Data/raw/README.md
+
+Data/processed/*
+!Data/processed/README.md
+
+# Binary data
+*.parquet
+*.feather
+*.pickle
+*.pkl
+
+# Disease analysis generated datasets
+Disease_Trend_Analysis/outputs/*.parquet
+Disease_Trend_Analysis/outputs/*.csv
+Disease_Trend_Analysis/outputs/*.db
+Disease_Trend_Analysis/outputs/*.pkl

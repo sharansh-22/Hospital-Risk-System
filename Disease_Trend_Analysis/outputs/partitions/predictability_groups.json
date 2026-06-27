@@ -1,0 +1,15 @@
+{
+    "forecastable": [
+        "Bronchitis",
+        "Gastroenteritis",
+        "Influenza",
+        "Pneumonia"
+    ],
+    "stable": [],
+    "unforecastable": [
+        "Asthma",
+        "COVID-19",
+        "Cardiovascular Disease",
+        "Unknown"
+    ]
+}

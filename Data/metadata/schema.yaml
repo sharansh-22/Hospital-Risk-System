@@ -1,0 +1,49 @@
+# Schema definition for Hospital Risk System (HRS) data pipelines
+raw_admissions:
+  columns:
+    admission_id:
+      type: string
+      required: true
+      nullable: false
+    patient_id:
+      type: string
+      required: true
+      nullable: false
+    admission_date:
+      type: datetime
+      required: true
+      nullable: false
+    discharge_date:
+      type: datetime
+      required: false
+      nullable: true
+    diagnosis_code:
+      type: string
+      required: true
+      nullable: false
+    diagnosis_name:
+      type: string
+      required: true
+      nullable: false
+    age:
+      type: integer
+      required: false
+      nullable: true
+      min_value: 0
+      max_value: 120
+
+processed_time_series:
+  columns:
+    date:
+      type: datetime
+      required: true
+      nullable: false
+    disease:
+      type: string
+      required: true
+      nullable: false
+    admission_count:
+      type: integer
+      required: true
+      nullable: false
+      min_value: 0
