@@ -1,0 +1,9 @@
+.git
+.gitignore
+__pycache__
+.ipynb_checkpoints
+*.pyc
+.env
+.venv
+Dashboard/database/medicines.db
+HCS-
