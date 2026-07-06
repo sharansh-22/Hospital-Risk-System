@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  hrs-dashboard:
+    build: .
+    container_name: hrs_v1
+    ports:
+      - "8501:8501"
+    volumes:
+      - hrs_db_data:/app/Dashboard/database
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
+
+volumes:
+  hrs_db_data:

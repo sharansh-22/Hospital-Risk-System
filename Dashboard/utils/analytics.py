@@ -90,23 +90,4 @@ def get_health_distribution() -> pd.DataFrame:
     return df
 
 
-def get_research_outputs() -> dict:
-    """
-    Loads pre-computed research layer outputs.
-    Does NOT rerun any analytical pipelines.
-    """
-    base = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
-                        "Disease_Trend_Analysis", "outputs")
 
-    result = {"metrics": None, "partitions": None}
-
-    metrics_path = os.path.join(base, "metrics_summary.csv")
-    if os.path.exists(metrics_path):
-        result["metrics"] = pd.read_csv(metrics_path)
-
-    partitions_path = os.path.join(base, "partitions", "predictability_groups.json")
-    if os.path.exists(partitions_path):
-        with open(partitions_path, 'r') as f:
-            result["partitions"] = json.load(f)
-
-    return result
