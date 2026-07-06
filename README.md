@@ -155,11 +155,5 @@ Static visualizations generated during the trend analysis are stored under [Repo
 
 ---
 
-## Contributors
-- Suryansh Spec (Lead Engineer)
-- [Add contributor name / placeholder]
-
----
-
 ## License
 This project is licensed under the MIT License - see the LICENSE placeholder for details.
