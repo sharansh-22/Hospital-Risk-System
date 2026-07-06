@@ -51,3 +51,6 @@ Disease_Trend_Analysis/outputs/*.parquet
 Disease_Trend_Analysis/outputs/*.csv
 Disease_Trend_Analysis/outputs/*.db
 Disease_Trend_Analysis/outputs/*.pkl
+
+# Nested unrelated repository
+HCS-/
