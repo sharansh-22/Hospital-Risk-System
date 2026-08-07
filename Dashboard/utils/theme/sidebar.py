@@ -11,11 +11,11 @@ def render_sidebar(active_page):
         unsafe_allow_html=True
     )
 
-    if st.sidebar.button("Medicines", use_container_width=True, key="nav_medicines"):
+    if st.sidebar.button("Medicines", width="stretch", key="nav_medicines"):
         if active_page != "medicines":
             st.switch_page("pages/Medicine_Search.py")
 
-    if st.sidebar.button("About", use_container_width=True, key="nav_about"):
+    if st.sidebar.button("About", width="stretch", key="nav_about"):
         if active_page != "about":
             st.switch_page("pages/About.py")
 

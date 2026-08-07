@@ -85,7 +85,7 @@ with r2c3:
     sel_avail = st.selectbox("Availability", avail_options, index=0)
 with r2c4:
     render_html("<div style='height: 24px;'></div>")
-    if st.button("Reset Filters", use_container_width=True):
+    if st.button("Reset Filters", width="stretch"):
         st.session_state.search_query = ""
         st.query_params.clear()
         st.rerun()
